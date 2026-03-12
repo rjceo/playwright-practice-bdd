@@ -1,0 +1,79 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "example-feature;example-scenario",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Example scenario",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 291181100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the example page",
+            "match": {
+              "location": "features\\step_definitions\\example_steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 660004700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I perform an action",
+            "match": {
+              "location": "features\\step_definitions\\example_steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 667999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should see the expected result",
+            "match": {
+              "location": "features\\step_definitions\\example_steps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 107399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 104146500
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "example-feature",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Example Feature",
+    "tags": [],
+    "uri": "features\\example.feature"
+  }
+]

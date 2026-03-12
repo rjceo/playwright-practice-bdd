@@ -1,0 +1,19 @@
+{
+  "name": "playwright-practice-bdd",
+  "version": "1.0.0",
+  "description": "Test automation project using BDD and Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cucumber-js --world-parameters '{\"headless\": false}'",
+    "test:debug": "cucumber-js --world-parameters '{\"headless\": false, \"slowMo\": 1000}'"
+  },
+  "keywords": ["playwright", "bdd", "cucumber", "automation"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.0.0",
+    "@playwright/test": "^1.40.0",
+    "playwright": "^1.40.0"
+  }
+}
